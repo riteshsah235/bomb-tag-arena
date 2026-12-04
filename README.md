@@ -22,24 +22,6 @@ fuse runs out, the holder explodes. The last player standing wins the round.
 The free Render instance sleeps when idle, so the first visit can take about a
 minute to wake it.
 
-## Contents
-
-- [Overview](#overview)
-- [Screenshots](#screenshots)
-- [Features](#features)
-- [How to play](#how-to-play)
-- [Tech stack](#tech-stack)
-- [Project structure](#project-structure)
-- [Architecture](#architecture)
-- [Data schema and protocol](#data-schema-and-protocol)
-- [Getting started](#getting-started)
-- [Testing](#testing)
-- [Deployment](#deployment)
-- [Security and privacy](#security-and-privacy)
-- [Known limitations](#known-limitations)
-- [Roadmap](#roadmap)
-- [Releases](#releases)
-
 ## Overview
 
 Bomb Tag Arena is a server-authoritative WebSocket game with no accounts, no
